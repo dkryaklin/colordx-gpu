@@ -1,5 +1,16 @@
 # @colordx/gpu
 
+> [!IMPORTANT]
+> **This repo has moved to [dkryaklin/colordx](https://github.com/dkryaklin/colordx/tree/main/packages/gpu)** (`packages/gpu`), next to `@colordx/core`. This copy is archived and gets no more updates.
+>
+> **Nothing changes if you install from npm.** The package is still `@colordx/gpu`, and new versions are published from the new repo. Keep using:
+>
+> ```bash
+> npm install @colordx/gpu
+> ```
+>
+> Open issues and pull requests at [dkryaklin/colordx](https://github.com/dkryaklin/colordx/issues).
+
 [![npm version](https://img.shields.io/npm/v/@colordx/gpu?labelColor=764be5&color=ffc200)](https://www.npmjs.com/package/@colordx/gpu)
 [![bundle size](https://img.shields.io/bundlejs/size/@colordx/gpu?labelColor=764be5&color=ffc200)](https://bundlejs.com/?q=@colordx/gpu)
 [![zero dependencies](https://img.shields.io/badge/dependencies-0-ffc200?labelColor=764be5)](https://github.com/dkryaklin/colordx-gpu/blob/main/package.json)
